@@ -14,7 +14,7 @@ export default function CheckoutPage() {
     e.preventDefault();
     setSubmitted(true);
     clearCart();
-    setTimeout(() => navigate('/'), 3000); // Redirect after 3s
+    setTimeout(() => navigate('/'), 3000);
   };
 
   if (submitted) {
